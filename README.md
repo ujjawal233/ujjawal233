@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Ujjawal Singh</h1>
 <h3 align="center">A passionate Data Science & Machine Learning enthusiast from India</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ujjawal2333&label=Profile%20views&color=0e75b6&style=flat" alt="ujjawal233" /> </p>
-
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ujjawal233" alt="ujjawal233" /></a> </p>
 
 - 🔭 I’m currently working on [Student Performance Prediction Model](https://github.com/ujjawal233)
